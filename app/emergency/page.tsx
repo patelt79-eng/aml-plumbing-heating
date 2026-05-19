@@ -41,19 +41,36 @@ export default function EmergencyPage() {
           >
             Emergency?
             <br />
-            <span style={{ color: "#CC1F1F" }}>Call Us Now.</span>
+            <span style={{ color: "#87CEEB" }}>Call Us Now.</span>
           </h1>
 
-          <p className="text-gray-400 text-lg mb-10 max-w-lg mx-auto">
+          <p className="text-muted text-lg mb-8 max-w-lg mx-auto">
             We&apos;re available 24 hours a day, every day of the year.
             No answering machines. No call centres. You speak to Andy directly.
           </p>
+
+          {/* Call-out price — prominent */}
+          <div className="inline-flex flex-col items-center bg-brand/15 border-2 border-brand/40 rounded-2xl px-8 py-5 mb-8">
+            <span className="text-xs font-bold text-muted uppercase tracking-widest mb-1">
+              Emergency Call Out
+            </span>
+            <div className="flex items-baseline gap-2">
+              <span
+                className="font-black text-white"
+                style={{ fontFamily: "var(--font-barlow)", fontSize: "clamp(2.5rem, 6vw, 3.5rem)", lineHeight: 1 }}
+              >
+                £75
+              </span>
+              <span className="text-muted font-bold text-xl">+ VAT</span>
+            </div>
+            <span className="text-xs text-muted mt-1">Fixed call-out rate · no hidden fees</span>
+          </div>
 
           {/* Giant phone CTAs */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <a
               href="tel:02476013917"
-              className="inline-flex items-center justify-center gap-3 bg-brand text-white font-black px-10 py-5 rounded-lg hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
+              className="inline-flex items-center justify-center gap-3 bg-brand text-dark font-black px-10 py-5 rounded-lg hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
               style={{
                 fontFamily: "var(--font-barlow)",
                 fontSize: "clamp(1.4rem, 3vw, 1.8rem)",
@@ -78,8 +95,8 @@ export default function EmergencyPage() {
             </a>
           </div>
 
-          <p className="text-gray-500 text-sm">
-            Gas Safe Register No. 571616 · Coventry-based · 5.0 ★ Google
+          <p className="text-muted text-sm">
+            Gas Safe Register No. 558212 · Coventry-based · 5.0 ★ Google
           </p>
         </div>
       </section>
@@ -101,7 +118,7 @@ export default function EmergencyPage() {
               <li key={item} className="flex items-start gap-3 text-mid">
                 <svg
                   viewBox="0 0 20 20"
-                  fill="#CC1F1F"
+                  fill="#87CEEB"
                   width="18"
                   height="18"
                   className="shrink-0 mt-0.5"

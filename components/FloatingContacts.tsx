@@ -28,7 +28,7 @@ export default function FloatingContacts() {
         aria-label="Call AML Plumbing & Heating"
         className="rounded-full flex items-center justify-center shadow-lg transition-transform duration-200 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand"
         style={{
-          backgroundColor: "#CC1F1F",
+          backgroundColor: "#87CEEB",
           width: "52px",
           height: "52px",
         }}
@@ -36,7 +36,7 @@ export default function FloatingContacts() {
         <svg
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 24 24"
-          fill="white"
+          fill="#1C3A5C"
           width="24"
           height="24"
           aria-hidden="true"

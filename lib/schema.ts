@@ -37,7 +37,7 @@ export const businessSchema = {
           "@type": "Organization",
           name: "Gas Safe Register",
         },
-        identifier: "571616",
+        identifier: "558212",
       },
     },
     {
@@ -48,7 +48,7 @@ export const businessSchema = {
           name: "Are you Gas Safe registered?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes — AML Plumbing & Heating Ltd is Gas Safe registered, registration number 571616. You can verify this at gassaferegister.co.uk.",
+            text: "Yes — AML Plumbing & Heating Ltd is Gas Safe registered, registration number 558212. You can verify this at gassaferegister.co.uk.",
           },
         },
         {

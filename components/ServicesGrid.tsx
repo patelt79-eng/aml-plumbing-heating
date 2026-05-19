@@ -88,7 +88,8 @@ export default function ServicesGrid() {
           {services.map((service) => (
             <li
               key={service.title}
-              className="group border border-gray-100 rounded-lg p-6 hover:border-brand hover:shadow-md transition-all duration-200 cursor-default"
+              className="group bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-200 cursor-default"
+              style={{ borderTop: "3px solid #87CEEB" }}
             >
               <span className="block text-brand mb-4 group-hover:scale-110 transition-transform duration-200 origin-left">
                 {service.icon}

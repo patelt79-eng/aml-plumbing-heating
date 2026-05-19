@@ -15,23 +15,23 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-dark shadow-lg">
+    <header className="sticky top-0 z-40 bg-brand shadow-md">
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link
             href="/"
-            className="flex items-center gap-1 shrink-0 py-2 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark rounded"
+            className="flex items-center gap-1 shrink-0 py-2 focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand rounded"
             aria-label="AML Plumbing & Heating — Home"
           >
             <span
               className="text-2xl font-black tracking-tight leading-none"
-              style={{ fontFamily: "var(--font-barlow)", color: "#CC1F1F" }}
+              style={{ fontFamily: "var(--font-barlow)", color: "#1C3A5C" }}
             >
               AML
             </span>
             <span
-              className="text-sm font-semibold text-white leading-tight hidden sm:block"
+              className="text-sm font-semibold text-dark leading-tight hidden sm:block"
               style={{ fontFamily: "var(--font-barlow)" }}
             >
               Plumbing &amp; Heating
@@ -44,7 +44,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-150 focus:outline-none focus:text-white"
+                className="text-sm font-medium text-dark/80 hover:text-dark transition-colors duration-150 focus:outline-none focus:text-dark"
               >
                 {link.label}
               </Link>
@@ -55,7 +55,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <a
               href="tel:02476013917"
-              className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white bg-brand px-4 py-2 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
+              className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold text-white bg-dark px-4 py-2 rounded hover:bg-mid transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand"
               style={{ minHeight: "44px" }}
             >
               <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
@@ -67,7 +67,7 @@ export default function Navbar() {
             {/* Mobile call button */}
             <a
               href="tel:02476013917"
-              className="sm:hidden flex items-center justify-center w-11 h-11 rounded bg-brand text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
+              className="sm:hidden flex items-center justify-center w-11 h-11 rounded bg-dark text-white focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand"
               aria-label="Call us"
             >
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
@@ -78,7 +78,7 @@ export default function Navbar() {
             {/* Hamburger */}
             <button
               onClick={() => setOpen(!open)}
-              className="md:hidden flex items-center justify-center w-11 h-11 text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark rounded"
+              className="md:hidden flex items-center justify-center w-11 h-11 text-dark focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand rounded"
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
               aria-controls="mobile-menu"
@@ -101,7 +101,7 @@ export default function Navbar() {
       {open && (
         <nav
           id="mobile-menu"
-          className="md:hidden bg-mid border-t border-gray-700"
+          className="md:hidden bg-dark border-t border-dark/20"
           aria-label="Mobile navigation"
         >
           <ul className="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-1 list-none m-0">
@@ -110,7 +110,7 @@ export default function Navbar() {
                 <Link
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="block py-3 px-2 text-base font-medium text-white border-b border-gray-600 last:border-0 hover:text-brand transition-colors duration-150 focus:outline-none focus:text-brand"
+                  className="block py-3 px-2 text-base font-medium text-white border-b border-white/10 last:border-0 hover:text-brand transition-colors duration-150 focus:outline-none focus:text-brand"
                 >
                   {link.label}
                 </Link>
@@ -119,7 +119,7 @@ export default function Navbar() {
             <li className="pt-2 pb-1">
               <a
                 href="tel:07875176864"
-                className="block text-center py-3 font-semibold text-white bg-brand rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand"
+                className="block text-center py-3 font-semibold text-dark bg-brand rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand"
                 style={{ minHeight: "44px" }}
               >
                 Also call: 07875 176864

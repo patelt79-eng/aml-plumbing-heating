@@ -23,7 +23,7 @@ function Stars({ count }: { count: number }) {
         <svg
           key={i}
           viewBox="0 0 20 20"
-          fill="#CC1F1F"
+          fill="#F59E0B"
           width="16"
           height="16"
           aria-hidden="true"

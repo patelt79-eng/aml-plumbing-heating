@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-brand: #CC1F1F;
-  --color-brand-hover: #A81818;
-  --color-dark: #111111;
-  --color-mid: #3A3A3A;
-  --color-muted: #6B6B6B;
-  --color-surface: #F0EFED;
+  --color-brand: #87CEEB;
+  --color-brand-hover: #6BBADE;
+  --color-dark: #1C3A5C;
+  --color-mid: #2A4F75;
+  --color-muted: #9CB8D4;
+  --color-surface: #EBF4FB;
   --font-sans: var(--font-outfit);
   --font-display: var(--font-barlow);
 }
@@ -21,7 +21,7 @@ html {
 
 body {
   background: #ffffff;
-  color: #111111;
+  color: #1C3A5C;
 }
 
 @media (prefers-reduced-motion: reduce) {

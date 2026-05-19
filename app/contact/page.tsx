@@ -71,7 +71,7 @@ export default function ContactPage() {
           >
             Contact Us
           </h1>
-          <p className="text-gray-400 text-lg max-w-lg">
+          <p className="text-muted text-lg max-w-lg">
             For urgent work, call us directly. For quotes and non-emergency
             enquiries, use the form below.
           </p>
@@ -126,7 +126,7 @@ export default function ContactPage() {
               </div>
               <p className="text-sm text-muted leading-relaxed">
                 Available every day of the year including weekends and bank
-                holidays. Gas Safe Register No. 571616.
+                holidays. Gas Safe Register No. 558212.
               </p>
             </div>
           </div>

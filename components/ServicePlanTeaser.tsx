@@ -15,12 +15,12 @@ export default function ServicePlanTeaser() {
         <div className="flex flex-col lg:flex-row lg:items-center gap-12">
           {/* Left */}
           <div className="flex-1">
-            <p className="text-xs font-semibold uppercase tracking-widest text-white/60 mb-3">
+            <p className="text-xs font-semibold uppercase tracking-widest text-dark/60 mb-3">
               Monthly service plan
             </p>
             <h2
               id="plan-heading"
-              className="font-black uppercase text-white leading-tight mb-4"
+              className="font-black uppercase text-dark leading-tight mb-4"
               style={{
                 fontFamily: "var(--font-barlow)",
                 fontSize: "clamp(2rem, 5vw, 3.5rem)",
@@ -30,26 +30,26 @@ export default function ServicePlanTeaser() {
               <br />
               From £9.58 / Month
             </h2>
-            <p className="text-white/80 text-base leading-relaxed max-w-md">
+            <p className="text-dark/80 text-base leading-relaxed max-w-md">
               Our service plan gives you complete peace of mind. Annual boiler
               service, priority response, and direct access — all for less than
               the cost of a coffee a day.
             </p>
-            <p className="text-white/60 text-xs mt-2">£9.58 + VAT per month · Collected via GoCardless</p>
+            <p className="text-dark/60 text-xs mt-2">£9.58 + VAT per month · Collected via GoCardless</p>
           </div>
 
           {/* Right */}
           <div className="lg:w-80">
-            <div className="bg-white/10 border border-white/20 rounded-xl p-8">
+            <div className="bg-dark/10 border border-dark/20 rounded-xl p-8">
               <ul className="space-y-3 list-none p-0 m-0 mb-8">
                 {included.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-white">
+                  <li key={item} className="flex items-start gap-3 text-sm text-dark">
                     <svg
                       viewBox="0 0 20 20"
                       fill="currentColor"
                       width="18"
                       height="18"
-                      className="shrink-0 mt-0.5 text-white/80"
+                      className="shrink-0 mt-0.5 text-dark/70"
                       aria-hidden="true"
                     >
                       <path
@@ -64,7 +64,7 @@ export default function ServicePlanTeaser() {
               </ul>
               <Link
                 href="/service-plan"
-                className="block w-full text-center bg-white text-brand font-bold py-3.5 rounded hover:bg-gray-50 transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand"
+                className="block w-full text-center bg-dark text-white font-bold py-3.5 rounded hover:bg-mid transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand"
                 style={{ fontFamily: "var(--font-barlow)", fontSize: "1.1rem", minHeight: "48px" }}
               >
                 View Plan Details

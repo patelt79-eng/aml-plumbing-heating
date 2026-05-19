@@ -104,7 +104,7 @@ export default function ServicesPage() {
           >
             Services
           </h1>
-          <p className="text-gray-400 text-lg max-w-xl">
+          <p className="text-muted text-lg max-w-xl">
             Gas Safe registered plumbing and heating services across Coventry and
             surrounding areas. Available 24 hours a day.
           </p>
@@ -149,7 +149,7 @@ export default function ServicesPage() {
                     <li key={item} className="flex items-start gap-2 text-sm text-mid">
                       <svg
                         viewBox="0 0 16 16"
-                        fill="#CC1F1F"
+                        fill="#87CEEB"
                         width="14"
                         height="14"
                         className="shrink-0 mt-0.5"

@@ -45,9 +45,9 @@ export default async function AreaPage({ params }: Props) {
         <div className="max-w-6xl mx-auto">
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="mb-6">
-            <ol className="flex items-center gap-2 text-xs text-gray-500 list-none p-0 m-0">
+            <ol className="flex items-center gap-2 text-xs text-muted list-none p-0 m-0">
               <li>
-                <Link href="/" className="inline-block py-2 hover:text-gray-300 transition-colors duration-150 focus:outline-none focus:text-gray-300">
+                <Link href="/" className="inline-block py-2 hover:text-muted transition-colors duration-150 focus:outline-none focus:text-muted">
                   Home
                 </Link>
               </li>
@@ -57,7 +57,7 @@ export default async function AreaPage({ params }: Props) {
                 </svg>
               </li>
               <li>
-                <span className="text-gray-400">Areas</span>
+                <span className="text-muted">Areas</span>
               </li>
               <li aria-hidden="true">
                 <svg viewBox="0 0 20 20" fill="currentColor" width="12" height="12">
@@ -65,7 +65,7 @@ export default async function AreaPage({ params }: Props) {
                 </svg>
               </li>
               <li>
-                <span className="text-gray-300" aria-current="page">{area.name}</span>
+                <span className="text-muted" aria-current="page">{area.name}</span>
               </li>
             </ol>
           </nav>
@@ -83,13 +83,13 @@ export default async function AreaPage({ params }: Props) {
           >
             {area.headline}
           </h1>
-          <p className="text-gray-400 text-base leading-relaxed max-w-2xl mb-8">
+          <p className="text-muted text-base leading-relaxed max-w-2xl mb-8">
             {area.intro}
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="tel:02476013917"
-              className="inline-flex items-center justify-center gap-3 bg-brand text-white font-bold px-8 py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
+              className="inline-flex items-center justify-center gap-3 bg-brand text-dark font-bold px-8 py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 focus:ring-offset-dark"
               style={{ fontFamily: "var(--font-barlow)", fontSize: "1.1rem", minHeight: "52px" }}
             >
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">

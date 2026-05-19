@@ -75,17 +75,17 @@ export default function ServicePlanPage() {
             Protect Your Boiler
             <br />
             From{" "}
-            <span style={{ color: "#CC1F1F" }}>
+            <span style={{ color: "#87CEEB" }}>
               £9.58 + VAT
             </span>
             <br />
             Per Month
           </h1>
-          <p className="text-gray-400 text-lg max-w-lg mx-auto">
+          <p className="text-muted text-lg max-w-lg mx-auto">
             Peace of mind for less than the cost of a coffee a day. Annual
             service, priority response, and direct access to Andy.
           </p>
-          <p className="text-gray-600 text-sm mt-3">
+          <p className="text-muted text-sm mt-3">
             Collected via GoCardless · No long-term contract · Cancel any time
           </p>
         </div>
@@ -112,7 +112,7 @@ export default function ServicePlanPage() {
                 <div className="shrink-0 w-8 h-8 rounded-full bg-brand flex items-center justify-center mt-0.5">
                   <svg
                     viewBox="0 0 16 16"
-                    fill="white"
+                    fill="#1C3A5C"
                     width="12"
                     height="12"
                     aria-hidden="true"
@@ -151,7 +151,7 @@ export default function ServicePlanPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="tel:02476013917"
-              className="inline-flex items-center justify-center gap-3 bg-brand text-white font-bold px-8 py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2"
+              className="inline-flex items-center justify-center gap-3 bg-brand text-dark font-bold px-8 py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2"
               style={{ fontFamily: "var(--font-barlow)", fontSize: "1.1rem", minHeight: "52px" }}
             >
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">

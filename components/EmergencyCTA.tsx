@@ -10,7 +10,7 @@ export default function EmergencyCTA() {
         <div>
           <h2
             id="emergency-cta-heading"
-            className="font-black uppercase text-white leading-tight"
+            className="font-black uppercase text-dark leading-tight"
             style={{
               fontFamily: "var(--font-barlow)",
               fontSize: "clamp(1.75rem, 4vw, 3rem)",
@@ -20,15 +20,27 @@ export default function EmergencyCTA() {
             <br />
             Burst pipe? No heating?
           </h2>
-          <p className="text-white/80 mt-2 text-base">
+          <p className="text-dark/70 mt-2 text-base">
             We&apos;re available 24 hours a day, 7 days a week.
           </p>
+
+          {/* Call-out price */}
+          <div className="mt-4 inline-flex items-baseline gap-2 bg-dark rounded-lg px-5 py-3">
+            <span className="text-xs font-bold text-muted uppercase tracking-widest">Emergency Call Out</span>
+            <span
+              className="font-black text-white"
+              style={{ fontFamily: "var(--font-barlow)", fontSize: "1.75rem", lineHeight: 1 }}
+            >
+              £75
+            </span>
+            <span className="text-muted font-semibold text-sm">+ VAT</span>
+          </div>
         </div>
 
         <div className="flex flex-col sm:flex-row gap-4 shrink-0">
           <a
             href="tel:02476013917"
-            className="inline-flex items-center justify-center gap-3 bg-white text-brand font-bold px-8 py-4 rounded hover:bg-gray-50 transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand text-lg"
+            className="inline-flex items-center justify-center gap-3 bg-dark text-white font-bold px-8 py-4 rounded hover:bg-mid transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand text-lg"
             style={{ fontFamily: "var(--font-barlow)", minHeight: "56px" }}
           >
             <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
@@ -38,7 +50,7 @@ export default function EmergencyCTA() {
           </a>
           <Link
             href="/emergency"
-            className="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white font-semibold px-6 py-4 rounded hover:border-white/70 transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-white/50 focus:ring-offset-2 focus:ring-offset-brand"
+            className="inline-flex items-center justify-center gap-2 border-2 border-dark/30 text-dark font-semibold px-6 py-4 rounded hover:border-dark/60 transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-dark/50 focus:ring-offset-2 focus:ring-offset-brand"
             style={{ minHeight: "56px" }}
           >
             Emergency Info

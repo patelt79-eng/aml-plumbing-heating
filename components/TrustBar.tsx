@@ -1,13 +1,6 @@
-const trustItems = [
-  {
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} width={22} height={22} aria-hidden="true">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
-      </svg>
-    ),
-    label: "Gas Safe Registered",
-    detail: "No. 571616",
-  },
+import Image from "next/image";
+
+const otherItems = [
   {
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" width={22} height={22} aria-hidden="true">
@@ -40,22 +33,52 @@ const trustItems = [
 
 export default function TrustBar() {
   return (
-    <section className="bg-surface border-b border-gray-200" aria-label="Trust signals">
+    <section className="bg-brand border-b border-dark/10" aria-label="Trust signals">
       <div className="max-w-6xl mx-auto px-4 py-5">
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-4 list-none m-0 p-0">
-          {trustItems.map((item) => (
+
+          {/* Gas Safe logo — real image */}
+          <li className="flex items-center gap-3">
+            <a
+              href="https://www.gassaferegister.co.uk/find-an-engineer/?engineerRegNo=558212"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-dark focus:ring-offset-2 focus:ring-offset-brand rounded"
+              aria-label="Gas Safe Register No. 558212"
+            >
+              <Image
+                src="/gas-safe-logo.png"
+                alt="Gas Safe Register"
+                width={60}
+                height={37}
+                className="shrink-0"
+                style={{ objectFit: "contain" }}
+              />
+              <span>
+                <span className="block text-sm font-semibold text-dark leading-tight">
+                  Gas Safe Registered
+                </span>
+                <span className="block text-xs text-dark/60 leading-tight">
+                  No. 558212
+                </span>
+              </span>
+            </a>
+          </li>
+
+          {otherItems.map((item) => (
             <li key={item.label} className="flex items-center gap-3">
-              <span className="text-brand shrink-0">{item.icon}</span>
+              <span className="text-dark shrink-0">{item.icon}</span>
               <span>
                 <span className="block text-sm font-semibold text-dark leading-tight">
                   {item.label}
                 </span>
-                <span className="block text-xs text-muted leading-tight">
+                <span className="block text-xs text-dark/60 leading-tight">
                   {item.detail}
                 </span>
               </span>
             </li>
           ))}
+
         </ul>
       </div>
     </section>

@@ -196,7 +196,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={state === "submitting"}
-        className="w-full bg-brand text-white font-bold py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed text-base cursor-pointer"
+        className="w-full bg-brand text-dark font-bold py-4 rounded hover:bg-brand-hover transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed text-base cursor-pointer"
         style={{ fontFamily: "var(--font-barlow)", minHeight: "52px" }}
       >
         {state === "submitting" ? "Sending..." : "Send Enquiry"}
